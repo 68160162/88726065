@@ -1,0 +1,160 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-size: 1rem;
+}
+
+.site-title {
+    font-size: 2rem;
+    color: #2c3e50;
+    text-align: center;
+}
+
+/* เมนูนำทาง */
+.menu {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    padding: 16px;
+    background-color: #2c3e50;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu a:hover,
+.menu a:focus {
+    color: orange;
+}
+
+/* CSS Grid แบบ Mobile-First */
+.page {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+        "header"
+        "sidebar"
+        "content"
+        "footer";
+    gap: 16px;
+}
+
+/* กำหนดตำแหน่งแต่ละส่วน */
+.page > header {
+    grid-area: header;
+}
+
+.page > nav {
+    grid-area: sidebar;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.page > main {
+    grid-area: content;
+    min-width: 0;
+    padding: 16px;
+}
+
+.page > footer {
+    grid-area: footer;
+    padding: 16px;
+}
+
+/* หน้าจอขนาด 768px ขึ้นไป */
+@media (min-width: 768px) {
+    .page {
+        grid-template-columns: 220px minmax(0, 1fr);
+        grid-template-areas:
+            "header  header"
+            "sidebar content"
+            "footer  footer";
+    }
+}
+
+/* จัดระยะห่างของเนื้อหา */
+main section {
+    margin-bottom: 24px;
+}
+
+/* การ์ดทักษะ */
+.card-body {
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+/* ตารางรายวิชา */
+table {
+    max-width: 100%;
+}
+
+caption {
+    caption-side: top;
+}
+
+th,
+td {
+    padding: 8px;
+    overflow-wrap: anywhere;
+}
+
+/* รูปภาพ */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ปุ่ม Transition */
+.btn-custom {
+    background-color: #2c3e50;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease,
+                transform 0.2s ease;
+}
+
+.btn-custom:hover,
+.btn-custom:focus-visible {
+    background-color: #34495e;
+    transform: translateY(-2px);
+}
+
+/* Loading Spinner */
+.spinner {
+    width: 32px;
+    height: 32px;
+    margin-top: 16px;
+    border: 4px solid #e0e0e0;
+    border-top: 4px solid #2c3e50;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ปุ่มจาก Figma */
+.btn-contact {
+  width: 160px;              /* แทนด้วยค่า W ที่อ่านได้จาก Figma */
+  height: 48px;              /* แทนด้วยค่า H ที่อ่านได้จาก Figma */
+  background-color: #2c3e50; /* แทนด้วยค่า Fill ที่อ่านได้จาก Figma */
+  color: white;
+  border: none;
+  border-radius: 6px;        /* แทนด้วยค่า Corner radius ที่อ่านได้จาก Figma */
+  padding: 12px 24px;        /* แทนด้วยค่า Padding: แนวตั้ง แนวนอน ที่อ่านได้จาก Figma */
+  font-size: 16px;           /* แทนด้วยขนาดตัวอักษรที่อ่านได้จาก Figma */
+  font-weight: 500;          /* แทนด้วยน้ำหนักตัวอักษรที่อ่านได้จาก Figma */
+}

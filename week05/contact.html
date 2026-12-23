@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    </header>
+    <h1>ติดต่อเรา</h1>
+    <form action="#" method="POST">
+        <fieldset>
+            <legend>แบบฟอร์มติดต่อ</legend>
+            </header>
+            <main>
+                <p>
+                    <label for="name">ชื่อ</label>
+                    <input type="text" id="name" name="name" required />
+                </p>
+                <p>
+                    <label for="email">อีเมล</label>
+                    <input type="email" id="email" name="email" required />
+                </p>
+                <p>
+                    <label for="topic">หัวข้อ</label>
+                    <select id="topic" name="topic">
+                        <option value="question">สอบถามทั่วไป</option>
+                        <option value="complaint">แจ้งปัญหา</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="phone">เบอร์โทรศัพท์</label>
+                    <input type="tel" id="phone" name="phone" placeholder="0812345678" pattern="0[0-9]{9}"
+                        maxlength="10" required />
+                </p>
+                <p>
+                    <label for="message">ข้อความ</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </p>
+
+                <button type="submit">ส่งข้อความ</button>
+                <button type="button" aria-label="ปิดแบบฟอร์มติดต่อ">×</button>
+        </fieldset>
+    </form>
+
+    <body>
+        </header>
+        <h1>ติดต่อเรา</h1>
+        <form action="#" method="POST">
+            <fieldset>
+                <legend>แบบฟอร์มติดต่อแบบ Table</legend>
+                </header>
+                <main>
+                    <table>
+                        <tr>
+                            <td><label for="name2">ชื่อ</label></td>
+                            <td>
+                                <input type="text" id="name2" name="name" required>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td><label for="email2">อีเมล</label></td>
+                            <td>
+                                <input type="email" id="email2" name="email" required>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td><label for="topic2">หัวข้อ</label></td>
+                            <td>
+                                <select id="topic2" name="topic">
+                                    <option value="question">สอบถามทั่วไป</option>
+                                    <option value="complaint">แจ้งปัญหา</option>
+                                </select>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td><label for="phone2">เบอร์โทรศัพท์</label></td>
+                            <td>
+                                <input type="tel" id="phone2" name="phone" placeholder="0812345678" pattern="0[0-9]{9}"
+                                    maxlength="10" required>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td><label for="message2">ข้อความ</label></td>
+                            <td>
+                                <textarea id="message2" name="message" rows="5" required></textarea>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td></td>
+                            <td>
+                                <button type="submit">ส่งข้อความ</button>
+                                <button type="button" aria-label="ปิดแบบฟอร์มติดต่อ">×</button>
+                            </td>
+                        </tr>
+                    </table>
+
+            </fieldset>
+        </form>
+    </body>
+
+</html>
